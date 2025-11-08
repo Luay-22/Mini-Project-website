@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <title>مطعمنا - تواصل معنا</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Amiri">
+    <style>
+        body, h1, h2, h3, h4, h5, h6 { font-family: "Amiri", serif }
+        .w3-bar-block .w3-bar-item { padding: 20px }
+    </style>
+</head>
+<body>
+
+<div class="w3-top">
+    <div class="w3-bar w3-white w3-card" id="myNavbar">
+        <a href="index.html" class="w3-bar-item w3-button w3-wide">مطعمنا</a>
+        <div class="w3-left w3-hide-small">
+            <a href="index.html" class="w3-bar-item w3-button">الرئيسية</a>
+            <a href="menu.html" class="w3-bar-item w3-button">القائمة</a>
+            <a href="contact.html" class="w3-bar-item w3-button">التواصل</a>
+            <a href="login.html" class="w3-bar-item w3-button">تسجيل الدخول</a>
+        </div>
+    </div>
+</div>
+
+<div class="w3-container w3-padding-64" style="max-width:1100px; margin-top:80px;" id="contact">
+    <h1>تواصل معنا</h1><br>
+    <p>
+        نحن نقدر رأيك! لحجز طاولة أو لأي استفسارات، يرجى التواصل معنا عبر الهاتف أو ملء النموذج أدناه.
+    </p>
+    <p class="w3-text-blue-grey w3-large"><b>العنوان: شارع الأمير محمد، جازان، المملكة العربية السعودية</b></p>
+    <p>يمكنك أيضاً الاتصال بنا على هاتف: 00 123 456 789</p>
+    
+    <form action="/action_page.php" target="_blank">
+        <p><input class="w3-input w3-padding-16" type="text" placeholder="الاسم" required name="Name"></p>
+        <p><input class="w3-input w3-padding-16" type="number" placeholder="عدد الأشخاص" required name="People"></p>
+        <p><input class="w3-input w3-padding-16" type="datetime-local" placeholder="التاريخ والوقت" required name="date" value="2025-11-05T20:00"></p>
+        <p><input class="w3-input w3-padding-16" type="text" placeholder="رسالة \ طلبات خاصة" required name="Message"></p>
+        
+        <p><input class="w3-button w3-light-grey w3-section" type="submit" value="إرسال الرسالة"></p>
+    </form>
+</div>
+
+<footer class="w3-center w3-light-grey w3-padding-32">
+    </footer>
+
+</body>
+</html>
